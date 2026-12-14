@@ -314,11 +314,6 @@ El repositorio incluye soluciones aceptadas e intentos anteriores que documentan
 
 ## 🧭 Enfoque profesional
 
-Mi enfoque integra la seguridad como una parte transversal de la ingeniería de software, desde las primeras decisiones de diseño hasta la monitorización de las aplicaciones.
-
-
-## 🧭 Enfoque profesional
-
 Mi enfoque integra la seguridad como una parte transversal de la ingeniería de software.
 
 ```mermaid
